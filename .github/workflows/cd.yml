@@ -7,6 +7,8 @@ on:
       - production
   repository_dispatch:
     types: [deploy]
+  workflow_dispatch:
+    
 
 env:
   NEXT_PUBLIC_BASE_PATH: ""
